@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ProjetoSegurancaInfo2</string>
+    <string name="armazenar">Armazenar</string>
+    <string name="matricula">CV3099105</string>
+    <string name="author">Matheus Augusto de Paula Silva</string>
+    <string name="recuperar">Recuperar</string>
+</resources>
